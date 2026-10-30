@@ -1,0 +1,12 @@
+.Rhistory
+.RData
+.Rprofile
+.Rproj.user/
+
+renv/
+
+*.tif
+*.ome.tiff
+
+
+results/
